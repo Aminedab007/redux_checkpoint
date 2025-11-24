@@ -1,0 +1,29 @@
+/* src/index.css */
+
+/* Fond général doux */
+.app-bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #e3f2fd, #f8f9fa);
+}
+
+/* Améliorer la lisibilité dans la card */
+.card-body {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Custom des boutons de filtre quand actifs */
+.btn-outline-primary.active,
+.btn-outline-success.active,
+.btn-outline-warning.active {
+  color: #fff !important;
+}
+
+/* Petites améliorations du scroll dans la card */
+.card-body::-webkit-scrollbar {
+  width: 6px;
+}
+.card-body::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 999px;
+}
